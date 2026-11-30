@@ -1,14 +1,20 @@
 # Issue update workflow
 
-Whenever the user asks to add a PACIFIC issue, complete all three updates by default:
+Whenever a new or corrected PACIFIC issue is supplied or encountered in the existing issue folder during requested work, complete these supporting website updates:
 
-1. Add the issue to DATA in issue.html, regenerate standalone issue pages and archive links with node scripts/generate-issues.cjs, update archive introductory copy, and feature the latest issue on both desktop and mobile homepages.
-2. Extract the featured photo from the supplied issue (or use a supplied original) and add it to photos.html with its caption and issue number. Preserve the original issue image.
-3. Update stats.html with the published season totals and a new series row. Attribute the source; flag inconsistent printed rates rather than silently changing them. Do not invent unreported statistics or expose unpublished future games.
+1. Update stats.html, including all relevant statistical tables and summary cards. For corrections, replace affected rows rather than adding duplicate rows, and reconcile subsequent published totals.
+2. Add or replace the relevant photographs in photos.html with accurate captions and issue attribution. Use a supplied original or extract the photograph from the issue; preserve the original issue image.
+3. Check the rest of the website for outdated statistics and update affected statistical text, summaries and metadata to agree with the latest published issue.
+4. Use only published results. Do not expose unpublished games, infer unreported statistics, or mix exhibition results into regular-season totals. Attribute sources and flag conflicting printed figures instead of silently changing them.
+5. Verify the updated figures against the supplied issues, reconcile weekly and season counting totals where possible, inspect gallery crops and captions, and check affected local links and assets before delivery.
 
-Check local links/assets and generated navigation before delivery. Do not hand-edit generated issue-N.html files.
+The existing automated issue upload process handles the issue itself. Do not upload, replace or modify issue images, change that process, or change the website design. Do not manually duplicate its issue-page, archive or homepage update work. Do not hand-edit generated issue-N.html files; if an authorized statistical correction affects generated content, update its source and use the existing generator.
 
-Explicit user exceptions override this default. Issue 16 covers the Futures Game: add its issue and gallery photo, but do not add its exhibition results to stats.html or season totals.
+Leave changes local and uncommitted. The user handles commits, pushing and publishing unless they explicitly instruct otherwise.
+
+Issue 16 covers the Futures Game: its gallery photo may be updated, but its exhibition results must not be added to regular-season tables or season totals.
+
+Explicit user exceptions override this workflow. These instructions guide requested work; they do not create a background folder watcher or scheduled automation.
 
 # Approved visual style
 
