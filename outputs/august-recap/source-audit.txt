@@ -1,0 +1,33 @@
+Source: https://docs.google.com/spreadsheets/d/1MBZuMgHZ_RCwb889loWi94aOKomsa6QPFSZPEiIdHRM/edit
+Sheet: Mariners 2026, rows 3–34 (Games 1–32). Read November 30, 2026.
+Coverage: July 27–August 31, 2026; July 5 games, August 27 games.
+Only these individual MLB game rows enter totals and charts. Aggregate row 2 is excluded because it extends beyond August. September and minor-league data excluded.
+Blank counting-stat cells follow the source spreadsheet zero convention. Every computed game rate agrees with the corrected source rate.
+
+{
+  "AB": 116,
+  "R": 11,
+  "H": 24,
+  "RBI": 16,
+  "BB": 10,
+  "SO": 43,
+  "HR": 3,
+  "2B": 5,
+  "3B": 0,
+  "SB": 7,
+  "HBP": 5,
+  "SF": 0
+}
+{
+  "AVG": 0.20689655172413793,
+  "OBP": 0.29770992366412213,
+  "SLG": 0.3275862068965517,
+  "OPS": 0.6252961305606739
+}
+
+AVG=H/AB. OBP=(H+BB+HBP)/(AB+BB+HBP+SF). SLG=(H+2B+2*3B+3*HR)/AB. OPS=OBP+SLG, rounded only for display.
+32 cumulative points per graph. Divider at 5.5, between July Game 5 and August Game 6.
+Game of the Month: August 13 at New York Yankees; 2-for-3, HR, 2 RBI, R, BB, SO, SB. 2.416667 OPS, highest in this coverage. Seattle won 8–2. Game Notes identifies first MLB HR.
+Nine-game hit streak: August 8–18, Games 12–20, 12-for-33 (.364).
+July 30 first hit (double); July 31 first home game; August 4 first RBI (two). August 21 HR distance 441 ft and three RBI from Game Notes/counts.
+Supplementary context must not override corrected counting stats.
