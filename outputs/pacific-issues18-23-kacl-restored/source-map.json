@@ -1,0 +1,32 @@
+[
+  {
+    "Source": "assets/mariners-stat-boxes-kacl-teal-v3.png",
+    "Issue": 18,
+    "Date": "2026-08-03"
+  },
+  {
+    "Source": "outputs/pacific-mariners-aug4-aug9-kacl.png",
+    "Issue": 19,
+    "Date": "2026-08-10"
+  },
+  {
+    "Source": "outputs/pacific-issue21-mariners-aug11-aug16-kacl.png",
+    "Issue": 20,
+    "Date": "2026-08-17"
+  },
+  {
+    "Source": "outputs/pacific-issue22-stat-box-corrected.png",
+    "Issue": 21,
+    "Date": "2026-08-24"
+  },
+  {
+    "Source": "outputs/pacific-issue23-stat-box-corrected.png",
+    "Issue": 22,
+    "Date": "2026-08-31"
+  },
+  {
+    "Source": "outputs/pacific-issue23-sep7-stat-boxes-corrected.png",
+    "Issue": 23,
+    "Date": "2026-09-07"
+  }
+]
