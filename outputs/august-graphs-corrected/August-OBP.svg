@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="224" viewBox="28 560 370 224" version="1.1"><title>Tater MLB cumulative OBP, July 27–August 31, 2026</title><desc>32 cumulative game points from corrected Tater Game Log, Mariners 2026 rows 3–34, read December 2, 2026. Original chart geometry and editable Arial text retained. July–August divider at Game 5.5.</desc><g id="cumulative-july-august-mlb-obp">
+<line x1="72" y1="735.0" x2="327" y2="735.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="60" y="739.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.000</text>
+<line x1="72" y1="705.5" x2="327" y2="705.5" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="60" y="709.5" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.100</text>
+<line x1="72" y1="676.0" x2="327" y2="676.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="60" y="680.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.200</text>
+<line x1="72" y1="646.5" x2="327" y2="646.5" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="60" y="650.5" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.300</text>
+<line x1="72" y1="617.0" x2="327" y2="617.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="60" y="621.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.400</text>
+<line x1="72" y1="617" x2="72" y2="735" stroke="#9ca6ae" stroke-width="1" />
+<line x1="72" y1="735" x2="327" y2="735" stroke="#9ca6ae" stroke-width="1" />
+<line x1="109.01612903225806" y1="617" x2="109.01612903225806" y2="735" stroke="#006653" stroke-width="1" stroke-dasharray="4 4" opacity=".65" />
+<text x="101.01612903225806" y="609" fill="#006653" font-family="Arial" font-size="11" font-weight="bold" text-anchor="end">JULY</text>
+<text x="117.01612903225806" y="609" fill="#006653" font-family="Arial" font-size="11" font-weight="bold" text-anchor="start">AUGUST</text>
+<polyline fill="none" stroke="#006653" stroke-width="2.2" points="72.000000,735.000000 80.225806,698.125000 88.451613,710.416667 96.677419,661.250000 104.903226,676.000000 113.129032,685.833333 121.354839,691.296296 129.580645,687.419355 137.806452,676.000000 146.032258,674.487179 154.258065,678.809524 162.483871,670.869565 170.709677,665.588235 178.935484,659.909091 187.161290,655.000000 195.387097,646.031746 203.612903,645.606061 211.838710,646.500000 220.064516,640.600000 228.290323,642.812500 236.516129,643.690476 244.741935,644.488636 252.967742,642.010870 261.193548,636.666667 269.419355,638.613861 277.645161,642.285714 285.870968,642.981651 294.096774,643.628319 302.322581,644.230769 310.548387,644.793388 318.774194,646.031746 327.000000,647.175573" />
+<circle cx="72.000000" cy="735.000000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 1 | 2026-07-27 | OBP 0.000000000</title></circle>
+<line x1="72.0" y1="735" x2="72.0" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="80.225806" cy="698.125000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 2 | 2026-07-28 | OBP 0.125000000</title></circle>
+<line x1="80.2258064516129" y1="735" x2="80.2258064516129" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="88.451613" cy="710.416667" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 3 | 2026-07-29 | OBP 0.083333333</title></circle>
+<line x1="88.45161290322581" y1="735" x2="88.45161290322581" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="96.677419" cy="661.250000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 4 | 2026-07-30 | OBP 0.250000000</title></circle>
+<line x1="96.6774193548387" y1="735" x2="96.6774193548387" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="104.903226" cy="676.000000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 5 | 2026-07-31 | OBP 0.200000000</title></circle>
+<line x1="104.90322580645162" y1="735" x2="104.90322580645162" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="113.129032" cy="685.833333" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 6 | 2026-08-01 | OBP 0.166666667</title></circle>
+<line x1="113.12903225806451" y1="735" x2="113.12903225806451" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="121.354839" cy="691.296296" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 7 | 2026-08-02 | OBP 0.148148148</title></circle>
+<line x1="121.35483870967741" y1="735" x2="121.35483870967741" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="129.580645" cy="687.419355" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 8 | 2026-08-04 | OBP 0.161290323</title></circle>
+<line x1="129.5806451612903" y1="735" x2="129.5806451612903" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="137.806452" cy="676.000000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 9 | 2026-08-05 | OBP 0.200000000</title></circle>
+<line x1="137.80645161290323" y1="735" x2="137.80645161290323" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="146.032258" cy="674.487179" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 10 | 2026-08-06 | OBP 0.205128205</title></circle>
+<line x1="146.03225806451613" y1="735" x2="146.03225806451613" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="154.258065" cy="678.809524" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 11 | 2026-08-07 | OBP 0.190476190</title></circle>
+<line x1="154.25806451612902" y1="735" x2="154.25806451612902" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="162.483871" cy="670.869565" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 12 | 2026-08-08 | OBP 0.217391304</title></circle>
+<line x1="162.48387096774195" y1="735" x2="162.48387096774195" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="170.709677" cy="665.588235" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 13 | 2026-08-09 | OBP 0.235294118</title></circle>
+<line x1="170.70967741935482" y1="735" x2="170.70967741935482" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="178.935484" cy="659.909091" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 14 | 2026-08-11 | OBP 0.254545455</title></circle>
+<line x1="178.93548387096774" y1="735" x2="178.93548387096774" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="187.161290" cy="655.000000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 15 | 2026-08-12 | OBP 0.271186441</title></circle>
+<line x1="187.16129032258064" y1="735" x2="187.16129032258064" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="195.387097" cy="646.031746" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 16 | 2026-08-13 | OBP 0.301587302</title></circle>
+<line x1="195.38709677419354" y1="735" x2="195.38709677419354" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="203.612903" cy="645.606061" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 17 | 2026-08-14 | OBP 0.303030303</title></circle>
+<line x1="203.61290322580646" y1="735" x2="203.61290322580646" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="211.838710" cy="646.500000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 18 | 2026-08-15 | OBP 0.300000000</title></circle>
+<line x1="211.83870967741936" y1="735" x2="211.83870967741936" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="220.064516" cy="640.600000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 19 | 2026-08-16 | OBP 0.320000000</title></circle>
+<line x1="220.06451612903226" y1="735" x2="220.06451612903226" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="228.290323" cy="642.812500" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 20 | 2026-08-18 | OBP 0.312500000</title></circle>
+<line x1="228.29032258064515" y1="735" x2="228.29032258064515" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="236.516129" cy="643.690476" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 21 | 2026-08-19 | OBP 0.309523810</title></circle>
+<line x1="236.51612903225808" y1="735" x2="236.51612903225808" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="244.741935" cy="644.488636" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 22 | 2026-08-20 | OBP 0.306818182</title></circle>
+<line x1="244.74193548387098" y1="735" x2="244.74193548387098" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="252.967742" cy="642.010870" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 23 | 2026-08-21 | OBP 0.315217391</title></circle>
+<line x1="252.96774193548387" y1="735" x2="252.96774193548387" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="261.193548" cy="636.666667" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 24 | 2026-08-22 | OBP 0.333333333</title></circle>
+<line x1="261.19354838709677" y1="735" x2="261.19354838709677" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="269.419355" cy="638.613861" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 25 | 2026-08-23 | OBP 0.326732673</title></circle>
+<line x1="269.41935483870964" y1="735" x2="269.41935483870964" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="277.645161" cy="642.285714" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 26 | 2026-08-24 | OBP 0.314285714</title></circle>
+<line x1="277.64516129032256" y1="735" x2="277.64516129032256" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="285.870968" cy="642.981651" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 27 | 2026-08-25 | OBP 0.311926606</title></circle>
+<line x1="285.8709677419355" y1="735" x2="285.8709677419355" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="294.096774" cy="643.628319" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 28 | 2026-08-26 | OBP 0.309734513</title></circle>
+<line x1="294.0967741935484" y1="735" x2="294.0967741935484" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="302.322581" cy="644.230769" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 29 | 2026-08-28 | OBP 0.307692308</title></circle>
+<line x1="302.3225806451613" y1="735" x2="302.3225806451613" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="310.548387" cy="644.793388" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 30 | 2026-08-29 | OBP 0.305785124</title></circle>
+<line x1="310.5483870967742" y1="735" x2="310.5483870967742" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="318.774194" cy="646.031746" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 31 | 2026-08-30 | OBP 0.301587302</title></circle>
+<line x1="318.7741935483871" y1="735" x2="318.7741935483871" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="327.000000" cy="647.175573" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 32 | 2026-08-31 | OBP 0.297709924</title></circle>
+<line x1="327.0" y1="735" x2="327.0" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<text x="72.0" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">1</text>
+<text x="104.90322580645162" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">5</text>
+<text x="146.03225806451613" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">10</text>
+<text x="187.16129032258064" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">15</text>
+<text x="228.29032258064515" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">20</text>
+<text x="269.41935483870964" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">25</text>
+<text x="327.0" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">32</text>
+<text transform="translate(32 755) scale(.77 1)" x="0" y="0" fill="#0b174e" font-family="Arial" font-size="12" font-weight="bold" text-anchor="start">GAME</text>
+<text transform="translate(199.5 779) scale(.77 1)" x="0" y="0" fill="#006653" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle">JULY–AUGUST</text>
+<polygon points="337.0,647.175572519084 349.0,629.175572519084 394.0,629.175572519084 394.0,665.175572519084 349.0,665.175572519084" fill="#006653" />
+<text transform="translate(388.0 656.175572519084) scale(.77 1)" x="0" y="0" fill="white" font-family="Arial" font-size="28" font-weight="bold" text-anchor="end">.298</text>
+<rect x="72" y="564" width="65" height="29" fill="#006653" />
+<text transform="translate(82 587) scale(.77 1)" x="0" y="0" fill="white" font-family="Arial" font-size="29" font-weight="bold" text-anchor="start">OBP</text>
+</g>
+</svg>

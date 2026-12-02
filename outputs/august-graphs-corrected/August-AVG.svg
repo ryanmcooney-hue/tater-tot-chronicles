@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="891" height="298" viewBox="28 241 891 298" version="1.1"><title>Tater MLB cumulative AVG, July 27–August 31, 2026</title><desc>32 cumulative game points from corrected Tater Game Log, Mariners 2026 rows 3–34, read December 2, 2026. Original chart geometry and editable Arial text retained. July–August divider at Game 5.5.</desc><g id="cumulative-july-august-mlb-avg">
+<line x1="80" y1="489.0" x2="838" y2="489.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="68" y="493.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.000</text>
+<line x1="80" y1="457.3333333333333" x2="838" y2="457.3333333333333" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="68" y="461.3333333333333" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.050</text>
+<line x1="80" y1="425.66666666666663" x2="838" y2="425.66666666666663" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="68" y="429.66666666666663" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.100</text>
+<line x1="80" y1="394.0" x2="838" y2="394.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="68" y="398.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.150</text>
+<line x1="80" y1="362.3333333333333" x2="838" y2="362.3333333333333" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="68" y="366.3333333333333" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.200</text>
+<line x1="80" y1="330.66666666666663" x2="838" y2="330.66666666666663" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="68" y="334.66666666666663" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.250</text>
+<line x1="80" y1="299.0" x2="838" y2="299.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="68" y="303.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.300</text>
+<line x1="80" y1="299" x2="80" y2="489" stroke="#9ca6ae" stroke-width="1" />
+<line x1="80" y1="489" x2="838" y2="489" stroke="#9ca6ae" stroke-width="1" />
+<line x1="190.03225806451613" y1="299" x2="190.03225806451613" y2="489" stroke="#006653" stroke-width="1" stroke-dasharray="4 4" opacity=".65" />
+<text x="182.03225806451613" y="291" fill="#006653" font-family="Arial" font-size="11" font-weight="bold" text-anchor="end">JULY</text>
+<text x="198.03225806451613" y="291" fill="#006653" font-family="Arial" font-size="11" font-weight="bold" text-anchor="start">AUGUST</text>
+<polyline fill="none" stroke="#0b174e" stroke-width="2.2" points="80.000000,489.000000 104.451613,489.000000 128.903226,489.000000 153.354839,440.282051 177.806452,451.745098 202.258065,458.841270 226.709677,462.611111 251.161290,443.761905 275.612903,409.833333 300.064516,416.619048 324.516129,422.333333 348.967742,411.764228 373.419355,404.555556 397.870968,385.598639 422.322581,379.384615 446.774194,362.333333 471.225806,357.965517 495.677419,356.204301 520.129032,345.060606 544.580645,346.276995 569.032258,352.063063 593.483871,357.398268 617.935484,348.259259 642.387097,338.206349 666.838710,339.561798 691.290323,345.989247 715.741935,345.357388 740.193548,349.666667 764.645161,348.935897 789.096774,352.862928 813.548387,353.285714 838.000000,357.965517" />
+<circle cx="80.000000" cy="489.000000" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 1 | 2026-07-27 | AVG 0.000000000</title></circle>
+<line x1="80.0" y1="489" x2="80.0" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="104.451613" cy="489.000000" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 2 | 2026-07-28 | AVG 0.000000000</title></circle>
+<line x1="104.45161290322581" y1="489" x2="104.45161290322581" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="128.903226" cy="489.000000" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 3 | 2026-07-29 | AVG 0.000000000</title></circle>
+<line x1="128.90322580645162" y1="489" x2="128.90322580645162" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="153.354839" cy="440.282051" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 4 | 2026-07-30 | AVG 0.076923077</title></circle>
+<line x1="153.35483870967744" y1="489" x2="153.35483870967744" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="177.806452" cy="451.745098" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 5 | 2026-07-31 | AVG 0.058823529</title></circle>
+<line x1="177.80645161290323" y1="489" x2="177.80645161290323" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="202.258065" cy="458.841270" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 6 | 2026-08-01 | AVG 0.047619048</title></circle>
+<line x1="202.25806451612902" y1="489" x2="202.25806451612902" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="226.709677" cy="462.611111" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 7 | 2026-08-02 | AVG 0.041666667</title></circle>
+<line x1="226.70967741935485" y1="489" x2="226.70967741935485" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="251.161290" cy="443.761905" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 8 | 2026-08-04 | AVG 0.071428571</title></circle>
+<line x1="251.16129032258064" y1="489" x2="251.16129032258064" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="275.612903" cy="409.833333" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 9 | 2026-08-05 | AVG 0.125000000</title></circle>
+<line x1="275.61290322580646" y1="489" x2="275.61290322580646" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="300.064516" cy="416.619048" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 10 | 2026-08-06 | AVG 0.114285714</title></circle>
+<line x1="300.06451612903226" y1="489" x2="300.06451612903226" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="324.516129" cy="422.333333" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 11 | 2026-08-07 | AVG 0.105263158</title></circle>
+<line x1="324.51612903225805" y1="489" x2="324.51612903225805" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="348.967742" cy="411.764228" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 12 | 2026-08-08 | AVG 0.121951220</title></circle>
+<line x1="348.96774193548384" y1="489" x2="348.96774193548384" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="373.419355" cy="404.555556" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 13 | 2026-08-09 | AVG 0.133333333</title></circle>
+<line x1="373.4193548387097" y1="489" x2="373.4193548387097" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="397.870968" cy="385.598639" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 14 | 2026-08-11 | AVG 0.163265306</title></circle>
+<line x1="397.8709677419355" y1="489" x2="397.8709677419355" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="422.322581" cy="379.384615" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 15 | 2026-08-12 | AVG 0.173076923</title></circle>
+<line x1="422.3225806451613" y1="489" x2="422.3225806451613" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="446.774194" cy="362.333333" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 16 | 2026-08-13 | AVG 0.200000000</title></circle>
+<line x1="446.7741935483871" y1="489" x2="446.7741935483871" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="471.225806" cy="357.965517" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 17 | 2026-08-14 | AVG 0.206896552</title></circle>
+<line x1="471.2258064516129" y1="489" x2="471.2258064516129" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="495.677419" cy="356.204301" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 18 | 2026-08-15 | AVG 0.209677419</title></circle>
+<line x1="495.6774193548387" y1="489" x2="495.6774193548387" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="520.129032" cy="345.060606" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 19 | 2026-08-16 | AVG 0.227272727</title></circle>
+<line x1="520.1290322580645" y1="489" x2="520.1290322580645" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="544.580645" cy="346.276995" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 20 | 2026-08-18 | AVG 0.225352113</title></circle>
+<line x1="544.5806451612902" y1="489" x2="544.5806451612902" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="569.032258" cy="352.063063" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 21 | 2026-08-19 | AVG 0.216216216</title></circle>
+<line x1="569.0322580645161" y1="489" x2="569.0322580645161" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="593.483871" cy="357.398268" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 22 | 2026-08-20 | AVG 0.207792208</title></circle>
+<line x1="593.483870967742" y1="489" x2="593.483870967742" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="617.935484" cy="348.259259" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 23 | 2026-08-21 | AVG 0.222222222</title></circle>
+<line x1="617.9354838709677" y1="489" x2="617.9354838709677" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="642.387097" cy="338.206349" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 24 | 2026-08-22 | AVG 0.238095238</title></circle>
+<line x1="642.3870967741935" y1="489" x2="642.3870967741935" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="666.838710" cy="339.561798" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 25 | 2026-08-23 | AVG 0.235955056</title></circle>
+<line x1="666.8387096774194" y1="489" x2="666.8387096774194" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="691.290323" cy="345.989247" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 26 | 2026-08-24 | AVG 0.225806452</title></circle>
+<line x1="691.2903225806451" y1="489" x2="691.2903225806451" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="715.741935" cy="345.357388" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 27 | 2026-08-25 | AVG 0.226804124</title></circle>
+<line x1="715.741935483871" y1="489" x2="715.741935483871" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="740.193548" cy="349.666667" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 28 | 2026-08-26 | AVG 0.220000000</title></circle>
+<line x1="740.1935483870968" y1="489" x2="740.1935483870968" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="764.645161" cy="348.935897" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 29 | 2026-08-28 | AVG 0.221153846</title></circle>
+<line x1="764.6451612903226" y1="489" x2="764.6451612903226" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="789.096774" cy="352.862928" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 30 | 2026-08-29 | AVG 0.214953271</title></circle>
+<line x1="789.0967741935484" y1="489" x2="789.0967741935484" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="813.548387" cy="353.285714" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 31 | 2026-08-30 | AVG 0.214285714</title></circle>
+<line x1="813.5483870967741" y1="489" x2="813.5483870967741" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="838.000000" cy="357.965517" r="3" fill="white" stroke="#0b174e" stroke-width="1.7"><title>Game 32 | 2026-08-31 | AVG 0.206896552</title></circle>
+<line x1="838.0" y1="489" x2="838.0" y2="494" stroke="#9ca6ae" stroke-width="1" />
+<text x="80.0" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">1</text>
+<text x="177.80645161290323" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">5</text>
+<text x="202.25806451612902" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">6</text>
+<text x="300.06451612903226" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">10</text>
+<text x="422.3225806451613" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">15</text>
+<text x="544.5806451612902" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">20</text>
+<text x="666.8387096774194" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">25</text>
+<text x="838.0" y="509" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">32</text>
+<text transform="translate(40 509) scale(.77 1)" x="0" y="0" fill="#0b174e" font-family="Arial" font-size="12" font-weight="bold" text-anchor="start">GAME</text>
+<text transform="translate(459.0 533) scale(.77 1)" x="0" y="0" fill="#0b174e" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle">JULY–AUGUST</text>
+<polygon points="848.0,357.9655172413793 860.0,339.9655172413793 915.0,339.9655172413793 915.0,375.9655172413793 860.0,375.9655172413793" fill="#0b174e" />
+<text transform="translate(909.0 366.9655172413793) scale(.77 1)" x="0" y="0" fill="white" font-family="Arial" font-size="28" font-weight="bold" text-anchor="end">.207</text>
+<rect x="80" y="245" width="83" height="34" fill="#0b174e" />
+<text transform="translate(90 270) scale(.77 1)" x="0" y="0" fill="white" font-family="Arial" font-size="29" font-weight="bold" text-anchor="start">AVG</text>
+</g>
+</svg>

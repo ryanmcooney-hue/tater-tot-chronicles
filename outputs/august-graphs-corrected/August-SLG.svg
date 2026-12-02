@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="347" height="224" viewBox="417 560 347 224" version="1.1"><title>Tater MLB cumulative SLG, July 27–August 31, 2026</title><desc>32 cumulative game points from corrected Tater Game Log, Mariners 2026 rows 3–34, read December 2, 2026. Original chart geometry and editable Arial text retained. July–August divider at Game 5.5.</desc><g id="cumulative-july-august-mlb-slg">
+<line x1="461" y1="735.0" x2="693" y2="735.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="449" y="739.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.000</text>
+<line x1="461" y1="705.5" x2="693" y2="705.5" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="449" y="709.5" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.100</text>
+<line x1="461" y1="676.0" x2="693" y2="676.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="449" y="680.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.200</text>
+<line x1="461" y1="646.5" x2="693" y2="646.5" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="449" y="650.5" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.300</text>
+<line x1="461" y1="617.0" x2="693" y2="617.0" stroke="#e1e7eb" stroke-width="0.8" />
+<text x="449" y="621.0" fill="#0b174e" font-family="Arial" font-size="13" font-weight="normal" text-anchor="end">.400</text>
+<line x1="461" y1="617" x2="461" y2="735" stroke="#9ca6ae" stroke-width="1" />
+<line x1="461" y1="735" x2="693" y2="735" stroke="#9ca6ae" stroke-width="1" />
+<line x1="494.6774193548387" y1="617" x2="494.6774193548387" y2="735" stroke="#006653" stroke-width="1" stroke-dasharray="4 4" opacity=".65" />
+<text x="486.6774193548387" y="609" fill="#006653" font-family="Arial" font-size="11" font-weight="bold" text-anchor="end">JULY</text>
+<text x="502.6774193548387" y="609" fill="#006653" font-family="Arial" font-size="11" font-weight="bold" text-anchor="start">AUGUST</text>
+<polyline fill="none" stroke="#006653" stroke-width="2.2" points="461.000000,735.000000 468.483871,735.000000 475.967742,735.000000 483.451613,689.615385 490.935484,700.294118 498.419355,706.904762 505.903226,710.416667 513.387097,703.392857 520.870968,688.906250 528.354839,692.857143 535.838710,696.184211 543.322581,684.634146 550.806452,682.555556 558.290323,674.795918 565.774194,672.596154 573.258065,649.181818 580.741935,643.448276 588.225806,644.596774 595.709677,636.666667 603.193548,639.436620 610.677419,643.310811 618.161290,646.883117 625.645161,633.024691 633.129032,629.642857 640.612903,632.247191 648.096774,636.666667 655.580645,637.680412 663.064516,640.600000 670.548387,632.884615 678.032258,635.747664 685.516129,634.910714 693.000000,638.362069" />
+<circle cx="461.000000" cy="735.000000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 1 | 2026-07-27 | SLG 0.000000000</title></circle>
+<line x1="461.0" y1="735" x2="461.0" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="468.483871" cy="735.000000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 2 | 2026-07-28 | SLG 0.000000000</title></circle>
+<line x1="468.48387096774195" y1="735" x2="468.48387096774195" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="475.967742" cy="735.000000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 3 | 2026-07-29 | SLG 0.000000000</title></circle>
+<line x1="475.96774193548384" y1="735" x2="475.96774193548384" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="483.451613" cy="689.615385" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 4 | 2026-07-30 | SLG 0.153846154</title></circle>
+<line x1="483.4516129032258" y1="735" x2="483.4516129032258" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="490.935484" cy="700.294118" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 5 | 2026-07-31 | SLG 0.117647059</title></circle>
+<line x1="490.93548387096774" y1="735" x2="490.93548387096774" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="498.419355" cy="706.904762" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 6 | 2026-08-01 | SLG 0.095238095</title></circle>
+<line x1="498.4193548387097" y1="735" x2="498.4193548387097" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="505.903226" cy="710.416667" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 7 | 2026-08-02 | SLG 0.083333333</title></circle>
+<line x1="505.9032258064516" y1="735" x2="505.9032258064516" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="513.387097" cy="703.392857" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 8 | 2026-08-04 | SLG 0.107142857</title></circle>
+<line x1="513.3870967741935" y1="735" x2="513.3870967741935" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="520.870968" cy="688.906250" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 9 | 2026-08-05 | SLG 0.156250000</title></circle>
+<line x1="520.8709677419355" y1="735" x2="520.8709677419355" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="528.354839" cy="692.857143" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 10 | 2026-08-06 | SLG 0.142857143</title></circle>
+<line x1="528.3548387096774" y1="735" x2="528.3548387096774" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="535.838710" cy="696.184211" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 11 | 2026-08-07 | SLG 0.131578947</title></circle>
+<line x1="535.8387096774194" y1="735" x2="535.8387096774194" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="543.322581" cy="684.634146" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 12 | 2026-08-08 | SLG 0.170731707</title></circle>
+<line x1="543.3225806451613" y1="735" x2="543.3225806451613" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="550.806452" cy="682.555556" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 13 | 2026-08-09 | SLG 0.177777778</title></circle>
+<line x1="550.8064516129032" y1="735" x2="550.8064516129032" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="558.290323" cy="674.795918" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 14 | 2026-08-11 | SLG 0.204081633</title></circle>
+<line x1="558.2903225806451" y1="735" x2="558.2903225806451" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="565.774194" cy="672.596154" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 15 | 2026-08-12 | SLG 0.211538462</title></circle>
+<line x1="565.7741935483871" y1="735" x2="565.7741935483871" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="573.258065" cy="649.181818" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 16 | 2026-08-13 | SLG 0.290909091</title></circle>
+<line x1="573.258064516129" y1="735" x2="573.258064516129" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="580.741935" cy="643.448276" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 17 | 2026-08-14 | SLG 0.310344828</title></circle>
+<line x1="580.741935483871" y1="735" x2="580.741935483871" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="588.225806" cy="644.596774" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 18 | 2026-08-15 | SLG 0.306451613</title></circle>
+<line x1="588.2258064516129" y1="735" x2="588.2258064516129" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="595.709677" cy="636.666667" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 19 | 2026-08-16 | SLG 0.333333333</title></circle>
+<line x1="595.7096774193549" y1="735" x2="595.7096774193549" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="603.193548" cy="639.436620" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 20 | 2026-08-18 | SLG 0.323943662</title></circle>
+<line x1="603.1935483870968" y1="735" x2="603.1935483870968" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="610.677419" cy="643.310811" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 21 | 2026-08-19 | SLG 0.310810811</title></circle>
+<line x1="610.6774193548388" y1="735" x2="610.6774193548388" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="618.161290" cy="646.883117" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 22 | 2026-08-20 | SLG 0.298701299</title></circle>
+<line x1="618.1612903225806" y1="735" x2="618.1612903225806" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="625.645161" cy="633.024691" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 23 | 2026-08-21 | SLG 0.345679012</title></circle>
+<line x1="625.6451612903226" y1="735" x2="625.6451612903226" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="633.129032" cy="629.642857" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 24 | 2026-08-22 | SLG 0.357142857</title></circle>
+<line x1="633.1290322580645" y1="735" x2="633.1290322580645" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="640.612903" cy="632.247191" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 25 | 2026-08-23 | SLG 0.348314607</title></circle>
+<line x1="640.6129032258065" y1="735" x2="640.6129032258065" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="648.096774" cy="636.666667" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 26 | 2026-08-24 | SLG 0.333333333</title></circle>
+<line x1="648.0967741935484" y1="735" x2="648.0967741935484" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="655.580645" cy="637.680412" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 27 | 2026-08-25 | SLG 0.329896907</title></circle>
+<line x1="655.5806451612904" y1="735" x2="655.5806451612904" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="663.064516" cy="640.600000" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 28 | 2026-08-26 | SLG 0.320000000</title></circle>
+<line x1="663.0645161290322" y1="735" x2="663.0645161290322" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="670.548387" cy="632.884615" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 29 | 2026-08-28 | SLG 0.346153846</title></circle>
+<line x1="670.5483870967741" y1="735" x2="670.5483870967741" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="678.032258" cy="635.747664" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 30 | 2026-08-29 | SLG 0.336448598</title></circle>
+<line x1="678.0322580645161" y1="735" x2="678.0322580645161" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="685.516129" cy="634.910714" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 31 | 2026-08-30 | SLG 0.339285714</title></circle>
+<line x1="685.516129032258" y1="735" x2="685.516129032258" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<circle cx="693.000000" cy="638.362069" r="2" fill="white" stroke="#006653" stroke-width="1.7"><title>Game 32 | 2026-08-31 | SLG 0.327586207</title></circle>
+<line x1="693.0" y1="735" x2="693.0" y2="740" stroke="#9ca6ae" stroke-width="1" />
+<text x="461.0" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">1</text>
+<text x="490.93548387096774" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">5</text>
+<text x="528.3548387096774" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">10</text>
+<text x="565.7741935483871" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">15</text>
+<text x="603.1935483870968" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">20</text>
+<text x="640.6129032258065" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">25</text>
+<text x="693.0" y="755" fill="#0b174e" font-family="Arial" font-size="12" font-weight="normal" text-anchor="middle">32</text>
+<text transform="translate(421 755) scale(.77 1)" x="0" y="0" fill="#0b174e" font-family="Arial" font-size="12" font-weight="bold" text-anchor="start">GAME</text>
+<text transform="translate(577.0 779) scale(.77 1)" x="0" y="0" fill="#006653" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle">JULY–AUGUST</text>
+<polygon points="703.0,638.3620689655172 715.0,620.3620689655172 760.0,620.3620689655172 760.0,656.3620689655172 715.0,656.3620689655172" fill="#006653" />
+<text transform="translate(754.0 647.3620689655172) scale(.77 1)" x="0" y="0" fill="white" font-family="Arial" font-size="28" font-weight="bold" text-anchor="end">.328</text>
+<rect x="461" y="564" width="65" height="29" fill="#006653" />
+<text transform="translate(471 587) scale(.77 1)" x="0" y="0" fill="white" font-family="Arial" font-size="29" font-weight="bold" text-anchor="start">SLG</text>
+</g>
+</svg>
