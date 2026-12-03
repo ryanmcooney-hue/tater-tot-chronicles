@@ -8,3 +8,9 @@
 .feature-photo{margin:0 0 34px}.feature-photo img{display:block;width:100%;height:auto}.feature-photo figcaption{font:14px/1.5 Arial,sans-serif;color:#52616d;margin-top:10px}
 .feature-article .question{color:var(--navy);margin-bottom:12px}.feature-article .answer{margin-bottom:28px}.feature-article .source-note{font:14px/1.6 Arial,sans-serif;border-top:1px solid var(--line);padding-top:20px}
 @media(max-width:700px){.feature-grid{grid-template-columns:1fr}.feature-card h2{font-size:28px}.feature-article{padding-left:20px;padding-right:20px;font-size:18px}.feature-article h2{font-size:30px}}
+
+/* Scope landing-page fixes so the long-form articles retain their layout. */
+.feature-grid{align-items:start;padding-bottom:58px}
+.feature-grid .feature-card{height:auto;min-width:0}
+.feature-grid .feature-card>img{height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--soft)}
+.feature-grid .feature-card>div{position:static}

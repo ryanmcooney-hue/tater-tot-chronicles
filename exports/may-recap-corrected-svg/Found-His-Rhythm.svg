@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="424px" height="276px" viewBox="0 0 424 276">
+<title>Found His Rhythm</title><desc>Hit .400 (20-for-50) over his final 12 games. Raised his season average from .247 to .284.</desc>
+<defs>
+<linearGradient id="navy-panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#001951"/><stop offset="1" stop-color="#000c42"/></linearGradient>
+<linearGradient id="green-panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#006b52"/><stop offset="1" stop-color="#004d39"/></linearGradient>
+<linearGradient id="brush-fill" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00553f"/><stop offset="0.45" stop-color="#003e2d"/><stop offset="0.8" stop-color="#00533d"/><stop offset="1" stop-color="#004630"/></linearGradient>
+</defs>
+
+<g id="background"><rect x="0" y="0" width="424" height="276" fill="#ffffff"/></g>
+<text x="212" y="36" fill="#00634b" font-family="Arial Narrow" font-size="40" font-weight="700" text-anchor="middle">FOUND HIS RHYTHM</text><text x="212" y="94" fill="#00134f" font-family="Arial" font-size="33" font-weight="400" text-anchor="middle">Hit .400 (20-for-50)</text><text x="212" y="151" fill="#00134f" font-family="Arial" font-size="33" font-weight="400" text-anchor="middle">over his final 12 games.</text><text x="212" y="208" fill="#00134f" font-family="Arial" font-size="33" font-weight="400" text-anchor="middle">Raised his season average</text><text x="212" y="265" fill="#00134f" font-family="Arial" font-size="33" font-weight="400" text-anchor="middle">from .247 to .284.</text>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="616px" height="425px" viewBox="0 0 616 425">
+<title>May Slash Line</title><desc>May slash line: .298 AVG / .341 OBP / .509 SLG; .850 OPS.</desc>
+<defs>
+<linearGradient id="navy-panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#001951"/><stop offset="1" stop-color="#000c42"/></linearGradient>
+<linearGradient id="green-panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#006b52"/><stop offset="1" stop-color="#004d39"/></linearGradient>
+<linearGradient id="brush-fill" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00553f"/><stop offset="0.45" stop-color="#003e2d"/><stop offset="0.8" stop-color="#00533d"/><stop offset="1" stop-color="#004630"/></linearGradient>
+</defs>
+
+<g id="background"><rect x="0" y="0" width="616" height="425" fill="#ffffff"/></g>
+<text x="308" y="36" fill="#00634b" font-family="Arial Narrow" font-size="43" font-weight="700" text-anchor="middle">MAY SLASH LINE</text><line x1="33" y1="57" x2="609" y2="57" stroke="#75b5d1" stroke-width="2.8" /><text x="308" y="160" fill="#00134f" font-family="Haettenschweiler" font-size="105" font-weight="400" text-anchor="middle">.298 / .341 / .509</text><text x="308" y="222" fill="#00634b" font-family="Arial Narrow" font-size="40" font-weight="700" text-anchor="middle">AVG  /  OBP  /  SLG</text><line x1="65" y1="249" x2="575" y2="249" stroke="#00134f" stroke-width="3.1" /><text x="308" y="360" fill="#00634b" font-family="Haettenschweiler" font-size="116" font-weight="400" text-anchor="middle">.850</text><text x="308" y="416" fill="#00134f" font-family="Arial Narrow" font-size="43" font-weight="700" text-anchor="middle">OPS</text>
+</svg>

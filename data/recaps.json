@@ -1,0 +1,47 @@
+[
+  {
+    "id": "april",
+    "title": "Tater’s April Roller Coaster",
+    "date": "April 2026",
+    "dateISO": "2026-04",
+    "image": "assets/april-recap.webp",
+    "thumbnail": "assets/thumbnails/recap-april.webp",
+    "url": "recap-april.html"
+  },
+  {
+    "id": "may",
+    "title": "Tater’s Breakout Month",
+    "date": "May 2026",
+    "dateISO": "2026-05",
+    "image": "assets/may-recap.webp",
+    "thumbnail": "assets/thumbnails/recap-may.webp",
+    "url": "recap-may.html"
+  },
+  {
+    "id": "june",
+    "title": "Tater’s Tacoma Homecoming",
+    "date": "June 2026",
+    "dateISO": "2026-06",
+    "image": "assets/june-recap.webp",
+    "thumbnail": "assets/thumbnails/recap-june.webp",
+    "url": "recap-june.html"
+  },
+  {
+    "id": "july",
+    "title": "Tater’s Final Tacoma Chapter",
+    "date": "July 2026",
+    "dateISO": "2026-07",
+    "image": "assets/july-recap.webp",
+    "thumbnail": "assets/thumbnails/recap-july.webp",
+    "url": "recap-july.html"
+  },
+  {
+    "id": "august",
+    "title": "Tater Struggles to Make Contact",
+    "date": "August 2026",
+    "dateISO": "2026-08",
+    "image": "assets/august recap.webp",
+    "thumbnail": "assets/thumbnails/recap-august.webp",
+    "url": "recap-august.html"
+  }
+]

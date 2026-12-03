@@ -1,0 +1,18 @@
+.stats-table-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--line);background:white;margin-top:20px}
+.stats-table-scroll:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.stats-table{width:100%;border-collapse:collapse;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+.stats-table caption{text-align:left;padding:12px 14px;font-size:16px;font-weight:700;color:var(--deep);background:#edf3f2}
+.stats-table th,.stats-table td{padding:10px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+.stats-table thead{background:var(--navy);color:white}
+.stats-table thead th{font-size:12px}
+.stats-table th:first-child{text-align:left;min-width:170px}
+.stats-table tbody th{color:var(--deep);font-size:14px;font-weight:600;white-space:normal;min-width:240px}
+.stats-table tbody tr:nth-child(even){background:#f6f8f8}
+.stats-table tbody tr:last-child>*{border-bottom:0}
+.row-detail{display:block;font-size:12px;color:#52616b;font-weight:400;line-height:1.4;margin-top:5px}
+.stats-note{font-size:15px;line-height:1.6;color:#52616b;max-width:1000px}
+.stats-note a,.stats-table a,.source-discrepancies a{color:var(--green);text-underline-offset:3px}
+.source-discrepancies{font-size:15px;line-height:1.6;max-width:1000px;border-top:1px solid var(--line);padding-top:15px}
+.source-discrepancies summary{cursor:pointer;font-weight:700;color:var(--deep)}
+.recap-coverage{margin-top:36px}
+@media(max-width:700px){.stats-table tbody th{min-width:200px}.stats-table-scroll{margin-top:16px}.stats-table th,.stats-table td{padding:9px 8px}}

@@ -12,3 +12,24 @@
 footer{background:var(--deep);color:#dce6ec;margin-top:0}.footrow{padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:1fr 1fr;gap:30px;font-size:12px}.footrow p{color:#9fb0bb}.disclaimer{line-height:1.5;color:#a9b8c1;max-width:570px;justify-self:end}
 @media(max-width:1050px){.hero-in{grid-template-columns:1fr}.hero-note{justify-self:start}.timeline{grid-template-columns:repeat(3,1fr);row-gap:16px}.lead-grid,.career-grid,.recapsec{grid-template-columns:1fr}.chaptergrid{grid-template-columns:repeat(2,1fr)}.archivegrid{grid-template-columns:repeat(2,1fr)}.story-shell{grid-template-columns:1fr}.readingnav{display:none}.mobilejump{display:block}.issue-strip{grid-template-columns:repeat(2,1fr)}.fieldgrid{grid-template-columns:1fr}.rankline{grid-template-columns:repeat(3,1fr)}.statcards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.bar span:last-child{display:none}.mastrow{min-height:92px;gap:12px}.sitebrand{font-size:25px}.pacific-logo-img{width:160px;max-width:38vw}.navrow{gap:21px}.wrap{padding-top:42px;padding-bottom:42px}.h1{font-size:46px}.h2{font-size:33px}.family-hero{min-height:615px}.hero-in{min-height:615px;padding-top:67px}.hero-in h1{font-size:52px}.hero-dek{font-size:20px}.timeline{grid-template-columns:repeat(2,1fr)}.currentin{align-items:flex-start;flex-direction:column;gap:5px}.lead-grid{gap:18px}.chaptergrid{grid-template-columns:1fr 1fr}.chapter{height:220px}.feature-card{grid-template-columns:1fr}.mini{grid-template-columns:105px 1fr}.mini img{width:105px;height:78px}.issue-strip,.recapgrid,.archivegrid{grid-template-columns:1fr}.storyphoto img{height:300px}.article{font-size:17px}.article .h1{font-size:43px}.article h2{font-size:30px}.careerline:before{left:28px}.career-event{grid-template-columns:1fr;padding-left:52px}.career-event .year{text-align:left}.career-event .event:before{left:21px}.career-event .media{grid-template-columns:1fr}.statcards{grid-template-columns:1fr 1fr}.rankline{grid-template-columns:1fr 1fr}.footrow{grid-template-columns:1fr}.disclaimer{justify-self:start}}
+
+/* Publication maintenance: original artwork stays uncropped at every size. */
+.archivegrid{align-items:start}
+.archivegrid>a.archivecard img{aspect-ratio:4/3;height:auto;object-fit:contain;background:#f2f4f4}
+.archivecard:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.publication-hero .wrap{padding-top:24px;padding-bottom:18px}
+.publication-hero .h1{font-size:clamp(30px,4vw,48px);line-height:1.05;margin-bottom:10px}
+.publication-date{margin:0;font-size:15px;color:var(--muted)}
+.issuewrap{padding-top:18px}
+.reading-instruction{max-width:1200px;margin:0 auto 16px;font-size:16px;line-height:1.5;color:#485963}
+.issuehead{align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.issueimg{height:auto}
+.gallery-jump{display:flex;flex-wrap:wrap;gap:12px 24px;padding-top:24px;padding-bottom:0}
+.gallery-jump a{font-weight:700;color:var(--green);text-underline-offset:4px}
+.gallery-section .wrap{padding-top:36px;padding-bottom:18px}
+.gallery-section:last-child .wrap{padding-bottom:58px}
+.gallery-section{scroll-margin-top:20px}
+.photo img{height:auto}
+.photo .pcap span{font-size:14px;line-height:1.45}
+@media(max-width:400px){.mastrow{gap:10px}.mastrow>div{min-width:0;flex:1}.sitebrand{font-size:clamp(18px,5.8vw,23px)}.pacific-logo-img{max-width:34vw}}
+@media(max-width:700px){.issuehead,.issuenav{align-items:stretch}.issuehead .btn,.issuenav .btn{flex:1 1 100%}.publication-hero .wrap{padding-top:22px;padding-bottom:16px}.reading-instruction{font-size:15px}.archivecard .kicker{line-height:1.5}}

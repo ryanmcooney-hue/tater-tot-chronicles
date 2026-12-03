@@ -1,0 +1,72 @@
+TATER TOT CHRONICLES — WEBSITE MAINTENANCE
+Completed December 2, 2026. Local, uncommitted changes only.
+
+COMPLETED
+- Corrected the regular run to Issues 1–23. The Futures Game is a supplemental edition.
+- Preserved old shared URLs and issue.html?issue=N links. The affected regular issues
+  use pacific-issue-16.html through pacific-issue-23.html as canonical addresses;
+  issue-16.html still leads to its original Futures Game publication, and the other
+  historical issue URLs redirect to the same stories they previously represented.
+- Simplified weekly cards to thumbnail, issue, publication date and headline.
+- Added five individual monthly recap pages and matching newest-first grids.
+- Standardized publication reading pages, reduced top spacing, and added the requested
+  reading instruction and full-resolution WebP buttons above and below the artwork.
+- Standardized the homepage masthead and simplified publication previews, preserving
+  the family hero, Road to the Draft section, family timeline and Stephen's Field.
+- Updated the career timeline through the published MLB milestones. The promotion
+  is dated to July rather than assigning an unsupported exact announcement date.
+- Rebuilt statistics from the corrected live Tater Game Log, read December 2, 2026.
+  Coverage stops at September 6: 57 AA games, 39 AAA games and 38 MLB games.
+  MLB RBI is corrected to 23. Weekly and calendar-month counting totals reconcile.
+  HBP and SF are included. The combined July–August recap has its own labeled row.
+- Fixed feature-preview cropping and the inherited image-height/footer overlap.
+- Organized all 42 existing gallery photos into the five requested categories,
+  retained captions/full-size links, and corrected issue attribution.
+- Added 29 uncropped WebP thumbnails totaling about 1.58 MB.
+
+VERIFICATION
+- 50 HTML files; 1,307 local links and asset references checked without errors.
+- 78 desktop/mobile page checks at 1440 and 390 pixels.
+- All 29 publication images and both full-resolution buttons verified.
+- All 48 historical numbered/query links verified, plus previous/next/archive flows.
+- Gallery images loaded successfully during ordinary scrolling at both tested sizes.
+- Feature descriptions remain inside their cards and clear of the footer.
+- Final targeted 320/390-pixel checks passed after fixing narrow-screen overflow.
+- Original artwork, analytics, protected articles and other preserved source files
+  were checked against initial hashes. A concurrent external update to Issue 6
+  appeared during the task; its unchanged statistics and gallery photo were verified,
+  and its thumbnail was refreshed. The newer original was left intact.
+- Game Log files, Google Sheets and Affinity documents were not edited.
+
+SOURCE DIFFERENCES / EDITORIAL DECISION
+- May recap artwork: 35 H, 13 doubles, 3 HR, 25 RBI and .299/.339/.522 (.861 OPS).
+  Corrected Game Log: 34 H, 12 doubles, 4 HR, 22 RBI and .298/.341/.509 (.850 OPS).
+- Issue 13's printed season line shows 8 doubles and 3 HR through 18 AAA games.
+  Corrected game rows and weekly totals show 9 doubles and 2 HR; the correct line is
+  .260/.308/.466 (.773 OPS). The stats page explicitly records both discrepancies.
+- Canon specifies Idaho 4A. The updated career timeline and homepage teaser use 4A.
+  The protected Road to the Draft and McGee Family Story still say 5A, as does older
+  source material. Their text was preserved as requested. A later editorial decision
+  is needed if those historical articles should receive a canon correction.
+- Original publication artwork remains unchanged by this maintenance work.
+
+MAINTENANCE SOURCES
+- issue.html retains the existing embedded DATA source. Keys preserve historical URL
+  identity; the n field is the number printed in the artwork. Do not renumber the keys.
+- data/recaps.json contains monthly publication metadata and verified WebP filenames.
+- data/published-game-log.json is a read-only snapshot of published game rows only.
+  It excludes the spreadsheet aggregate row and all unpublished games. Never replace
+  it with unfiltered season data. The AA date value 4.9 means April 9.
+- scripts/generate-issues.cjs generates publication pages and refreshes card regions.
+- scripts/generate-stats.cjs computes statistics from counting totals, not stored OPS.
+- scripts/build-thumbnails.py creates previews without overwriting source artwork.
+- scripts/verify-maintenance.py checks sources, links, assets and preserved-file hashes.
+- scripts/check-maintenance.cjs tests a local preview; --narrow runs targeted mobile checks.
+  It blocks external requests so tests do not add analytics traffic.
+
+QA records and screenshots: outputs/website-maintenance/.
+The initial browser-check log retains the narrow homepage failure; narrow-checks.json
+records the successful final recheck. Automatic approval review temporarily hit a
+usage limit during testing, then recovered; the required checks were completed.
+
+Nothing was committed, pushed or published.
