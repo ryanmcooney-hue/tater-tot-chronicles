@@ -230,5 +230,9 @@
   "assets/thumbnails/recap-august.webp": {
     "width": 640,
     "height": 427
+  },
+  "assets/30Issue24.webp": {
+    "width": 3100,
+    "height": 2340
   }
 }

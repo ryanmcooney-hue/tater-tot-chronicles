@@ -9,6 +9,10 @@ if (!match) throw new Error('Expected publication DATA in issue.html');
 // DATA keys retain historical URL identities; n is the number printed in the artwork.
 const data = JSON.parse(match[1]);
 const issues = Object.keys(data).sort((a,b) => Number(a)-Number(b)).map(key => ({legacy:Number(key), ...data[key]}));
+// Targeted additions preserve previously published pages.
+const onlyArg=process.argv.find(arg=>arg.startsWith('--only='));
+const only=onlyArg?Number(onlyArg.split('=')[1]):null;
+if(only!==null && !issues.some(x=>!x.supplement&&x.n===only)) throw new Error('Unknown issue: '+only);
 const recaps = JSON.parse(read('data/recaps.json'));
 const sizes = JSON.parse(read('data/publication-images.json'));
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -60,6 +64,7 @@ function replaceGrid(name, cards) {
 }
 for (let i=0;i<issues.length;i++) {
   const x=issues[i];
+  if(only!==null && (x.supplement || x.n!==only)) continue;
   if (!x.supplement && (!Number.isInteger(x.n)||x.n<1)) throw new Error('Invalid printed issue number');
   const html=page(x,issues[i-1],issues[i+1]);
   write(x.url,html);
@@ -69,12 +74,21 @@ for (let i=0;i<issues.length;i++) {
     write(old,html.replace('</head>','<meta http-equiv="refresh" content="0; url='+x.url+'">\n</head>'));
   }
 }
-for (let i=0;i<recaps.length;i++) write(recaps[i].url,page(recaps[i],recaps[i-1],recaps[i+1]));
+for (let i=0;only===null && i<recaps.length;i++) write(recaps[i].url,page(recaps[i],recaps[i-1],recaps[i+1]));
 replaceGrid('archive.html',issues.slice().reverse().map(card));
-replaceGrid('recaps.html',recaps.slice().reverse().map(card));
+if(only===null) replaceGrid('recaps.html',recaps.slice().reverse().map(card));
 let home=read('index.html');
-if (home.includes('<!-- home-recaps:start -->')) {
+if (only===null && home.includes('<!-- home-recaps:start -->')) {
   home=home.replace(/<!-- home-recaps:start -->.*?<!-- home-recaps:end -->/s,'<!-- home-recaps:start -->\n<div class="archivegrid">'+recaps.slice().reverse().map(card).join('\n')+'</div>\n<!-- home-recaps:end -->');
   write('index.html',home);
 }
+const regular=issues.filter(x=>!x.supplement);
+const latest=regular[regular.length-1];
+write('archive.html',read('archive.html').replace(/PACIFIC · Issues 1–\d+/, 'PACIFIC · Issues 1–'+latest.n));
+home=home.replace(/(<section class="section" id="latest">[\s\S]*?<div class="archivegrid">)[\s\S]*?(<\/div><p><a class="btn ghost" href="archive.html">)/,(_,a,b)=>a+regular.slice(-3).reverse().map(card).join('')+b);
+home=home.replace(/<a class="mobile-lead-card"[^>]*>[\s\S]*?<\/a>/g,block=>{
+ if(!block.includes('mobile-lead-media issue')) return block;
+ return block.replace(/href="[^"]*"/,'href="'+latest.url+'"').replace(/src="[^"]*"/,'src="'+urlPath(latest.thumbnail)+'"').replace(/alt="[^"]*"/,'alt="'+escape(labelFor(latest)+' — '+latest.title)+'"').replace(/(<div class="kicker">)[^<]*/,(_,a)=>a+escape(label(latest)+' · '+latest.date)).replace(/(<h2>)[^<]*/,(_,a)=>a+escape(latest.title));
+});
+write('index.html',home);
 console.log(`Generated ${issues.length} weekly publications, ${recaps.length} recaps, and compatibility pages; refreshed publication grids.`);
