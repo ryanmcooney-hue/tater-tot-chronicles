@@ -32,7 +32,7 @@ function total(rows) {
 }
 function row(label,rows,id='') {return {label,values:total(rows),id};}
 function renderTable(id,title,rows,first='Period') {
-  return `<div class="stats-table-scroll" role="region" aria-labelledby="${id}" tabindex="0"><table class="stats-table"><caption id="${id}">${title}</caption><thead><tr><th scope="col">${first}</th>${columns.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr${r.id?' id="'+r.id+'"':''}><th scope="row">${r.label}</th>${columns.map(c=>'<td>'+ (counts.includes(c)||c==='G'?r.values[c]:r.values[c].toFixed(3).replace(/^0\./,'.'))+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`;
+  return `<div class="stats-table-scroll" role="region" aria-labelledby="${id}" tabindex="0"><table class="stats-table"><caption id="${id}">${title}</caption><thead><tr><th scope="col">${first}</th>${columns.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr${r.id?' id="'+r.id+'"':''}><th scope="row">${r.label}</th>${columns.map(c=>'<td>'+ (r.values[c]==null?'—':(counts.includes(c)||c==='G'?r.values[c]:r.values[c].toFixed(3).replace(/^0\./,'.')))+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 const issueLink=n=>{const x=issues.find(x=>x.n===n);return `<a href="${x.url}">Issue ${n}</a>`;};
 const teams=['Arkansas Travelers · AA','Tacoma Rainiers · AAA','Seattle Mariners · MLB'];
@@ -61,17 +61,32 @@ for (let i=0;i<3;i++) for (const k of ['G',...counts]) {
   const monthlyTotal=Array.from({length:6},(_,m)=>total(sheets[i].rows.filter(r=>Number(r.date.slice(5,7))===m+4))).reduce((sum,r)=>sum+r[k],0);
   if(monthlyTotal!==season[i].values[k]) throw new Error('Monthly reconciliation: '+teams[i]+' '+k);
 }
+// Published aggregate extension: no unpublished or invented individual game rows.
+const supplement=JSON.parse(read('data/published-issue-24-stats.json'));
+const publication='<a href="assets/30Issue24.webp">Issue 24 · A Tale of Two Sweeps</a>';
+for(const k of ['G','AB','R','H','2B','3B','HR','RBI','BB','SO','SB']) {
+ if(season[2].values[k]+supplement.week[k]!==supplement.season[k]) throw new Error('Issue 24 reconciliation: '+k);
+}
+season[2]={id:'seattle',label:teams[2]+'<span class="row-detail">July 27–September 13 · '+publication+'</span>',values:supplement.season};
+weekly[2].push({label:publication+'<span class="row-detail">vs. Texas Rangers / @ Athletics · September 8–13</span>',values:supplement.week});
+const september=monthly.find(r=>r.label.startsWith('September · MLB'));
+for(const k of ['G','AB','R','H','2B','3B','HR','RBI','BB','SO','SB']) september.values[k]+=supplement.week[k];
+september.label='September · MLB (through September 13)';
+september.values.HBP=null;september.values.SF=null;september.values.OBP=null;september.values.OPS=null;
+september.values.AVG=september.values.H/september.values.AB;
+september.values.SLG=(september.values.H+september.values['2B']+2*september.values['3B']+3*september.values.HR)/september.values.AB;
+
 let old=read('stats.html');
 old=old.replace(/<style>.*?<\/style>/s,'<link rel="stylesheet" href="stats.css">');
-old=old.replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="Tater Tot McGee’s corrected 2026 AA, AAA and MLB statistics through September 6, 2026, covered by PACIFIC Issue 23.">');
-let main='<main><section class="pagehero"><div class="wrap"><div class="kicker">The season in numbers</div><h1 class="h1">Tater Tot McGee — 2026 Statistics</h1><p class="dek">Through September 6, 2026 · '+issueLink(23)+'.</p><p class="stats-note">Regular-season game totals from the corrected Tater Game Log. The Futures Game exhibition is excluded.</p>'+renderTable('season-heading','2026 season by level',season,'Team')+'</div></section>';
+old=old.replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="Tater Tot McGee’s corrected 2026 AA, AAA and MLB statistics through September 13, 2026, covered by PACIFIC Issue 24.">');
+let main='<main><section class="pagehero"><div class="wrap"><div class="kicker">The season in numbers</div><h1 class="h1">Tater Tot McGee — 2026 Statistics</h1><p class="dek">Through September 13, 2026 · '+publication+'.</p><p class="stats-note">Regular-season totals from the corrected Tater Game Log through September 6, extended with the published Issue 24 stat boxes through September 13. The Futures Game exhibition is excluded.</p>'+renderTable('season-heading','2026 season by level',season,'Team')+'</div></section>';
 for(let i=0;i<3;i++) main+=`<section id="${['arkansas-series','series-stats','mlb-weekly'][i]}"${i%2===0?' class="section-soft"':''}><div class="wrap"><div class="kicker">${i===2?'Week by week':'Series by series'}</div><h2 class="h2">${teams[i]}</h2>`+renderTable('weekly-'+i,i===2?'Seattle weekly statistics':(i===0?'Arkansas':'Tacoma')+' series statistics',weekly[i],'Publication / Opponent')+'</div></section>';
-main+='<section id="monthly-splits" class="section-soft"><div class="wrap"><div class="kicker">Month by month</div><h2 class="h2">Monthly Splits</h2><p class="stats-note">Calendar-month totals, separated by level. September is complete only through the latest published game on September 6.</p>'+renderTable('monthly-heading','2026 calendar-month splits',monthly)+
+main+='<section id="monthly-splits" class="section-soft"><div class="wrap"><div class="kicker">Month by month</div><h2 class="h2">Monthly Splits</h2><p class="stats-note">Calendar-month totals, separated by level. September includes the published September 8–13 aggregate. HBP and SF are unreported for that week; incomplete totals and dependent monthly rates are shown as —.</p>'+renderTable('monthly-heading','2026 calendar-month splits',monthly)+
 '<h3 class="h3 recap-coverage">Recap coverage</h3><p class="stats-note">June’s artwork combines AA and AAA. The August recap combines five July MLB games and 27 August MLB games; its 32-game line is different from the August-only split above.</p>'+renderTable('recap-heading','Combined periods shown in recap artwork',recapRows)+'</div></section>';
-main+='<section id="sources"><div class="wrap"><h2 class="h2">Sources &amp; scoring</h2><p class="stats-note">Source: corrected Tater Game Log, read December 2, 2026; AA games 1–57, AAA games 1–39 and MLB games 1–38. Publication links identify the matching coverage. Rates are calculated from game counting totals and rounded only for display. HBP = hit by pitch; SF = sacrifice fly; SO = strikeouts.</p><details class="source-discrepancies"><summary>Differences in preserved publication artwork</summary><p>The May recap prints 35 hits, 13 doubles, 3 home runs and 25 RBI, with a .299/.339/.522 line and .861 OPS. The corrected Game Log records 34 hits, 12 doubles, 4 home runs and 22 RBI: .298/.341/.509 and .850 OPS.</p><p>'+issueLink(13)+' prints 8 doubles and 3 home runs through 18 Tacoma games. The game rows and weekly series total 9 doubles and 2 home runs, yielding .260/.308/.466 and .773 OPS. These tables follow the Game Log; original artwork is preserved.</p></details></div></section></main>';
+main+='<section id="sources"><div class="wrap"><h2 class="h2">Sources &amp; scoring</h2><p class="stats-note">Source: corrected Tater Game Log, read December 2, 2026; AA games 1–57, AAA games 1–39 and MLB games 1–38. Issue 24 supplies aggregate results for MLB games 39–44; its printed season totals reconcile with the prior counting totals. HBP and SF are not reported in Issue 24. Publication links identify the matching coverage. Rates are calculated from game counting totals and rounded only for display. HBP = hit by pitch; SF = sacrifice fly; SO = strikeouts.</p><details class="source-discrepancies"><summary>Differences in preserved publication artwork</summary><p>The May recap prints 35 hits, 13 doubles, 3 home runs and 25 RBI, with a .299/.339/.522 line and .861 OPS. The corrected Game Log records 34 hits, 12 doubles, 4 home runs and 22 RBI: .298/.341/.509 and .850 OPS.</p><p>'+issueLink(13)+' prints 8 doubles and 3 home runs through 18 Tacoma games. The game rows and weekly series total 9 doubles and 2 home runs, yielding .260/.308/.466 and .773 OPS. These tables follow the Game Log; original artwork is preserved.</p></details></div></section></main>';
 old=old.replace(/<main>.*?<\/main>/s,main);
 fs.writeFileSync(path.join(root,'stats.html'),old);
-const audit={cutoff:source.cutoff,season:season.map((x,i)=>({team:teams[i],...x.values})),weekly:weekly.map((r,i)=>({team:teams[i],rows:r})),monthly,recapRows};
+const audit={cutoff:supplement.through,gameLogCutoff:source.cutoff,season:season.map((x,i)=>({team:teams[i],...x.values})),weekly:weekly.map((r,i)=>({team:teams[i],rows:r})),monthly,recapRows};
 fs.mkdirSync(path.join(root,'outputs/website-maintenance'),{recursive:true});
 fs.writeFileSync(path.join(root,'outputs/website-maintenance/stats-audit.json'),JSON.stringify(audit,null,2));
-console.log('Generated statistics: 3 season rows, 23 weekly rows, '+monthly.length+' monthly splits; all counting totals reconcile.');
+console.log('Generated statistics: 3 season rows, 24 weekly rows, '+monthly.length+' monthly splits; all counting totals reconcile.');
