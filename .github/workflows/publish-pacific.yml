@@ -1,0 +1,45 @@
+name: Publish PACIFIC
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/[0-9]*Issue[0-9]*.webp'
+      - '.github/workflows/publish-pacific.yml'
+      - 'scripts/publish-pacific.cjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: publish-pacific
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install preview and headline tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pacific" sharp@0.34.5
+          sudo apt-get update -qq
+          sudo apt-get install -y tesseract-ocr
+      - name: Generate and publish new issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/pacific/node_modules"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node scripts/publish-pacific.cjs
+          git add index.html archive.html issue.html data/publication-images.json assets/thumbnails/ 'pacific-issue-*.html' 'issue-*.html'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish new PACIFIC issues'
+            git push origin HEAD:main
+          fi
+          # A push made with GITHUB_TOKEN does not trigger a branch Pages build.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
